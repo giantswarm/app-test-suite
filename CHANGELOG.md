@@ -10,6 +10,7 @@ Based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), following
 - The agent instructions moved from `CLAUDE.md` to `AGENTS.md`, below a devctl-managed block of Giant Swarm
   conventions, so that Claude Code, Codex, Cursor and other agents read the same file. `CLAUDE.md` now imports
   `AGENTS.md`, and the generated `.cursor/rules/zz_generated.base-llm-rules.mdc` is gone.
+- Update ghcr.io/astral-sh/uv to v0.13.13 (giantswarm/app-test-suite#801)
 
 ## [1.1.1] - 2026-10-29
 

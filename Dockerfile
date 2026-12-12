@@ -1,4 +1,4 @@
-FROM gsoci.azurecr.io/giantswarm/alpine:3.24.3 AS binaries
+FROM gsoci.azurecr.io/giantswarm/alpine:3.25.0 AS binaries
 
 ARG TARGETARCH=amd64
 
